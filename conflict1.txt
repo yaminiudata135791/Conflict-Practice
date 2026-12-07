@@ -1,6 +1,2 @@
 Welcome to Git Merge Conflict Practice
-<<<<<<< HEAD
-This line will be modified user1.
-=======
-This line will be modified by user2.
->>>>>>> user2
+This line is modified by both users and conflict is resolved.
